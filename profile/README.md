@@ -10,7 +10,7 @@ Its mission is to provide a complete alternative to proprietary automation stack
 
 The undoRT ecosystem is composed of modular projects that work seamlessly together:
 
-* **[undoStudio](https://github.com/undoRT/undoOS)** `Desktop IDE`
+* **[undoStudio](https://github.com/undoRT/undoStudio)** `Desktop IDE`
   Desktop IDE for the undoRT industrial automation ecosystem, optimized for IEC 61131-3 Structured Text.
 
 * **[undoOS](https://github.com/undoRT/undoOS)** `Core OS`
